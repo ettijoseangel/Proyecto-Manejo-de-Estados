@@ -15,7 +15,8 @@ function ListaCompras() {
 
     // Función para eliminar un producto de la lista
     const eliminarProducto = (index) => {
-        // Completar la logica para eliminar un producto
+        const nuevaLista = productos.filter((_, i) => i !== index);
+        setProductos(nuevaLista);
     };
 
     return (
