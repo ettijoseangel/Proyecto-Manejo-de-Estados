@@ -4,11 +4,15 @@
 ---
 
 ## 🔴 Objetivo del proyecto
+
 El objetivo de este proyecto es crear una lista de compras interactiva usando `useState`. El usuario podrá agregar productos a la lista y eliminarlos cuando lo desee. Esto ayudará a comprender cómo manejar arreglos en el estado y cómo actualizarlo de manera eficiente.
+
 ---
 
 ## Proyecto: Lista de Compras Interactiva
+
 Imagina que vas al supermercado y necesitas llevar un control de los productos que compras. En lugar de usar lápiz y papel, quieres una aplicación web sencilla que te permita agregar productos a una lista y eliminarlos cuando ya los has comprado. La aplicación debe ser intuitiva, permitiendo a los usuarios visualizar su lista de compras en tiempo real.
+
 ---
 
 ## Instrucciones para el workshop/taller:
@@ -22,6 +26,7 @@ Imagina que vas al supermercado y necesitas llevar un control de los productos q
 ---
 
 ## Código inicial (Incompleto)
+
 ```jsx
 import { useState } from "react";
 
